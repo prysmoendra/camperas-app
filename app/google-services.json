@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "376545981521",
+    "project_id": "camperas-app",
+    "storage_bucket": "camperas-app.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:376545981521:android:374d9d09d774f50be43470",
+        "android_client_info": {
+          "package_name": "com.example.camperas"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAnThWSIE08dxsIjkwGIOmWSmnUCbT5wHg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
